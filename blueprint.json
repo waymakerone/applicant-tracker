@@ -4,18 +4,54 @@
   "description": "Post jobs, track applicants through your hiring pipeline, schedule interviews, and collaborate on hiring decisions — powered by Commander Tables, Calendar, and Contacts",
   "category": "tool",
   "framework": "react",
-  "tags": ["react", "typescript", "hiring", "recruitment", "applicants", "jobs", "hr", "interviews", "ats"],
+  "tags": [
+    "react",
+    "typescript",
+    "hiring",
+    "recruitment",
+    "applicants",
+    "jobs",
+    "hr",
+    "interviews",
+    "ats"
+  ],
   "is_featured": true,
   "difficulty": "intermediate",
   "estimated_time": "3-4 hours",
-  "commander_tools": ["Tables", "Calendar", "Contacts", "Tasks", "Docs"],
+  "commander_tools": [
+    "Tables",
+    "Calendar",
+    "Contacts",
+    "Tasks",
+    "Docs"
+  ],
   "app_type": "ex",
   "sections": [
-    { "id": "jobs-pipeline", "name": "Jobs & Pipeline", "purpose": "Kanban board tracking applicants through hiring stages with drag-and-drop" },
-    { "id": "applicant-detail", "name": "Applicant Detail", "purpose": "Full profile with resume viewer, interviews, evaluations, and activity timeline" },
-    { "id": "interviews-evaluations", "name": "Interviews & Evaluations", "purpose": "Schedule interviews and capture structured scorecards with ratings" },
-    { "id": "job-posting", "name": "Public Job Posting", "purpose": "Shareable job page with application form and resume upload — no login required" },
-    { "id": "dashboard", "name": "Hiring Dashboard", "purpose": "Open positions, applicant count, time to hire, source breakdown, pipeline funnel" }
+    {
+      "id": "jobs-pipeline",
+      "name": "Jobs & Pipeline",
+      "purpose": "Kanban board tracking applicants through hiring stages with drag-and-drop"
+    },
+    {
+      "id": "applicant-detail",
+      "name": "Applicant Detail",
+      "purpose": "Full profile with resume viewer, interviews, evaluations, and activity timeline"
+    },
+    {
+      "id": "interviews-evaluations",
+      "name": "Interviews & Evaluations",
+      "purpose": "Schedule interviews and capture structured scorecards with ratings"
+    },
+    {
+      "id": "job-posting",
+      "name": "Public Job Posting",
+      "purpose": "Shareable job page with application form and resume upload — no login required"
+    },
+    {
+      "id": "dashboard",
+      "name": "Hiring Dashboard",
+      "purpose": "Open positions, applicant count, time to hire, source breakdown, pipeline funnel"
+    }
   ],
   "design": {
     "colorPalette": "People-focused — violet (#7C3AED) primary, green for hired, red for rejected, blue for interviews",
@@ -26,5 +62,12 @@
   "starter_prompt": "I want to build an applicant tracker using the WaymakerOS Applicant Tracker blueprint. Use host_blueprint_get with blueprint_id \"applicant-tracker\" to get the full blueprint, then guide me through building it.",
   "seo_title": "Applicant Tracker (ATS) Template — Build with AI | WaymakerOS",
   "seo_description": "Build a custom applicant tracking system with Kanban pipeline, interviews, and job postings. Replaces Breezy HR — built on your data.",
-  "seo_keywords": ["applicant tracking system template", "ATS builder", "hiring pipeline app"]
+  "seo_keywords": [
+    "applicant tracking system template",
+    "ATS builder",
+    "hiring pipeline app"
+  ],
+  "topics": [
+    "hr"
+  ]
 }
